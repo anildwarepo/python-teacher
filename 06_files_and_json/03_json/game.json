@@ -1,0 +1,10 @@
+{
+  "title": "Dragon Quest Academy",
+  "difficulty": "medium",
+  "multiplayer": true,
+  "players": [
+    {"name": "Ana", "level": 5, "items": ["sword", "map"]},
+    {"name": "Ben", "level": 3, "items": []},
+    {"name": "Cy", "level": 8, "items": ["bow", "potion", "potion"]}
+  ]
+}

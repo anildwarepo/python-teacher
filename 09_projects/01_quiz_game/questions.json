@@ -1,0 +1,7 @@
+[
+  {"question": "What does len(\"cat\") return?", "choices": ["2", "3", "cat"], "answer": 2},
+  {"question": "Which one can't be changed after you make it?", "choices": ["list", "dictionary", "tuple"], "answer": 3},
+  {"question": "What is 7 % 3?", "choices": ["1", "2", "2.33"], "answer": 1},
+  {"question": "Which SQL word chooses rows?", "choices": ["WHERE", "ROWS", "ORDER BY"], "answer": 1},
+  {"question": "What does a class make?", "choices": ["modules", "objects", "loops"], "answer": 2}
+]

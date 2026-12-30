@@ -1,0 +1,13 @@
+day,item,quantity,price
+Mon,pencil,6,0.50
+Mon,juice,4,2.00
+Tue,notebook,2,3.50
+Tue,sandwich,1,4.50
+Wed,juice,3,2.00
+Wed,pencil,5,0.50
+Wed,eraser,4,0.75
+Thu,sandwich,2,4.50
+Thu,notebook,3,3.50
+Fri,juice,8,2.00
+Fri,sandwich,2,4.50
+Fri,pencil,10,0.50

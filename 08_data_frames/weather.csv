@@ -1,0 +1,16 @@
+city,day,high,low,rain
+Oslo,Mon,12,4,3.5
+Oslo,Tue,14,5,0
+Oslo,Wed,11,6,8.2
+Oslo,Thu,13,3,1.0
+Oslo,Fri,15,6,0
+Cairo,Mon,33,20,0
+Cairo,Tue,34,21,0
+Cairo,Wed,32,19,0
+Cairo,Thu,35,20,0
+Cairo,Fri,36,22,0
+Lima,Mon,21,16,0
+Lima,Tue,20,16,0.4
+Lima,Wed,22,17,0
+Lima,Thu,21,15,0.2
+Lima,Fri,23,17,0

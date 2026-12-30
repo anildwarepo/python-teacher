@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# Files created when lessons and projects run
+*.db
+output/
+my_*.json
+
+# The built website
+_site/
